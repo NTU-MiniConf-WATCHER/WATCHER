@@ -1,0 +1,6 @@
+gymnasium-robotics==1.4.2
+numpy==2.4.5
+stable_baselines3==2.8.0
+tensorboard==2.20.0
+torch==2.12.0
+tqdm==4.67.3
